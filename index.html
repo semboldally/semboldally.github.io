@@ -3,89 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sembol Dally Menü</title>
+<title>Sembol Dally Social Pub</title>
+<meta name="description" content="Sembol Dally Social Pub · Folkart Time Bornova · Menü ve kampanyalar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,700&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,700&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: akşam meyhanesi + pub — sıcak, davetkâr, net fiyatlar
-   IDEA: bar tezgâhındaki altın yaldızlı menü tahtası, telefonda
-   PICTURE: zeytin dalı ve altın logo; yemeklerde yuvarlak köşeli fotoğraflar
-   COLOUR and TYPE: zeytin-siyah zemin, altın, zeytin yeşili; Playfair italik logo, Barlow Condensed fiyat, Inter metin
-   LAYOUT: başlık, sabit kategori şeridi, kampanyalar, yiyecekler (görselli), içecekler */
-:root{color-scheme:dark;
---bg:#12130F;--panel:#1A1C16;--ink:#F3EBD8;
---soft:#CFC6B2;--gold:#D9B25F;--olive:#B9C48A;
---line:106,31,.28,rgba(217,178,95,.28));--chip:#23251D}
+:root{color-scheme:dark;--bg:#12130F;--panel:#1A1C16;--ink:#F3EBD8;--soft:#CFC6B2;--gold:#D9B25F;--olive:#B9C48A;--line:rgba(217,178,95,.28);--chip:#23251D}
 *{box-sizing:border-box;min-width:0}
 html{background:#12130F}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
-.ozel{background:var(--gold);color:#12130F;text-align:center;padding:18px 18px 16px;border-radius:18px;margin:20px 0 4px}
-.ozel-k{display:block;font:700 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.28em;margin-bottom:8px;opacity:.8}
-.ozel strong{display:block;font:700 clamp(19px,5.2vw,24px)/1.25 Inter,sans-serif;max-width:620px;margin:0 auto;text-wrap:balance}
-.ozel a{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;padding:0 16px;border-radius:999px;background:#12130F;color:#D9B25F;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
-header{padding:32px 0 18px;text-align:center}
-.sprig{width:min(320px,70%);height:auto;display:block;margin:0 auto -6px}
-.logo{font:italic 700 clamp(56px,14vw,84px)/.95 'Playfair Display',serif;color:var(--gold);margin:0}
-.logo2{font:700 26px/1 'Barlow Condensed',sans-serif;letter-spacing:.42em;margin:4px 0 0 .42em}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:560px;margin:0 auto;padding:36px max(5vw,18px) 24px;text-align:center}
+.sprig{width:min(300px,72%);height:auto;display:block;margin:0 auto -6px}
+.logo{font:italic 700 clamp(64px,17vw,92px)/.95 'Playfair Display',serif;color:var(--gold);margin:0}
+.logo2{font:700 28px/1 'Barlow Condensed',sans-serif;letter-spacing:.42em;margin:4px 0 0 .42em}
 .logo3{font:600 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.5em;color:var(--olive);margin:6px 0 0 .5em}
-.tag{font:italic 18px/1.4 'Playfair Display',serif;color:var(--soft);margin:16px 0 0}
-.info-top{margin-top:14px}
-.info{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.ozel{background:var(--gold);color:#12130F;padding:18px 18px 16px;border-radius:18px;margin:22px 0 0}
+.ozel-k{display:block;font:700 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.28em;margin-bottom:8px;opacity:.8}
+.ozel strong{display:block;font:700 clamp(19px,5.4vw,24px)/1.25 Inter,sans-serif;text-wrap:balance}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
 .info span,.info a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:var(--chip);color:var(--ink);font-size:14px;text-decoration:none;white-space:nowrap;min-height:40px}
 .info svg{width:16px;height:16px;stroke:var(--gold)}
-nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 14px -10px rgba(0,0,0,.6)}
-.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(4vw,16px);scrollbar-width:none;max-width:760px;margin:0 auto}
-.scroll::-webkit-scrollbar{display:none}
-.scroll a{flex:none;padding:10px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;background:var(--chip);min-height:44px;display:flex;align-items:center;white-space:nowrap}
-.scroll a.on{background:var(--gold);color:var(--bg)}
-.scroll .sep{flex:none;width:1px;background:var(--line);margin:6px 4px}
-.search{padding:14px 0 0}
-.search label{position:absolute;left:-9999px}
-.search input{width:100%;font:16px Inter,sans-serif;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:46px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-h2{font:600 32px/1.05 'Playfair Display',serif;margin:0 0 4px;text-wrap:balance}
-.sub{color:var(--soft);font-size:14px;margin:0 0 14px}
-section{padding:28px 0 8px;scroll-margin-top:76px}
-.group{font:600 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.3em;color:var(--olive);margin:40px 0 -8px;display:flex;align-items:center;gap:12px}
-.group::after{content:'';flex:1;height:1px;background:var(--line)}
-.camps{display:grid;gap:10px}
-.camp{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
-.camp b{font:700 46px/1 'Barlow Condensed',sans-serif;color:var(--gold)}
-.camp b small{font-size:24px}
-.camp .t{font-weight:600}.camp .d{color:var(--olive);font-size:14px}
-.camp .p{font:700 32px/1 'Barlow Condensed',sans-serif;white-space:nowrap}
-.camp.hi{background:var(--gold);border-color:var(--gold);color:var(--bg)}.camp.hi b,.camp.hi .d{color:var(--bg)}
-.note{font-size:14px;color:var(--soft);margin:12px 0 0}.note strong{color:var(--gold)}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
-.tek{padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
-.tek .k{font:600 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.12em;color:var(--olive)}
-.tek .p{font:700 36px/1.1 'Barlow Condensed',sans-serif;color:var(--gold);margin-top:8px}
-.tek p{margin:6px 0 0;font-size:14px}
-.items{list-style:none;margin:0;padding:0}
-.items li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line)}
-.items .n{font-weight:600}.items .x{display:block;font-size:13px;color:var(--soft);font-weight:400;margin-top:2px}
-.items .dots{flex:1}
-.items .pr{font:600 22px/1 'Barlow Condensed',sans-serif;color:var(--gold);white-space:nowrap}
-.items .pr small{font:500 13px Inter,sans-serif;color:var(--soft);margin-right:4px}
-.food{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.food li{display:grid;grid-template-columns:88px minmax(0,1fr) auto;align-items:center;gap:14px;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
-.food img{width:88px;height:88px;border-radius:12px;object-fit:cover;display:block;background:var(--chip)}
-.food .n{font-weight:600;font-size:17px;line-height:1.3}.food .x{display:block;font-size:13px;color:var(--soft);font-weight:400;margin-top:3px}
-.food .pr{font:700 26px/1 'Barlow Condensed',sans-serif;color:var(--gold);white-space:nowrap}
-.rep{font-size:12px;color:var(--soft);margin:10px 0 0;font-style:italic}
-.empty{display:none;color:var(--soft);padding:28px 0;text-align:center}
-footer{margin-top:40px;padding:32px 0 48px;border-top:1px solid var(--line);text-align:center;color:var(--soft);font-size:14px}
-footer .logo{font-size:40px;margin-bottom:14px}
-footer a{color:var(--gold)}
-.top{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;margin-top:14px;border-radius:999px;background:var(--chip);color:var(--ink);text-decoration:none;font-weight:500}
-@media(max-width:600px){.duo{grid-template-columns:minmax(0,1fr)}.camp{grid-template-columns:52px minmax(0,1fr) auto;padding:12px 14px}.camp b{font-size:38px}.camp .p{font-size:28px}
-.food li{grid-template-columns:76px minmax(0,1fr) auto;gap:12px}.food img{width:76px;height:76px}}
+.tag{font:italic 18px/1.4 'Playfair Display',serif;color:var(--soft);margin:20px 0 0}
+.go{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:72px;margin-top:22px;border-radius:18px;background:var(--gold);color:#12130F;text-decoration:none;font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:.12em;box-shadow:0 10px 30px -12px rgba(217,178,95,.6)}
+.go:active{transform:translateY(1px)}
+.go-s{color:var(--soft);font-size:14px;margin:10px 0 0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,18px) 32px;text-align:center;color:var(--soft);font-size:13px}
+footer .info{margin:0 0 14px}
+@media(prefers-reduced-motion:no-preference){.go{animation:p 2.4s ease-in-out 1s infinite}@keyframes p{50%{box-shadow:0 10px 36px -6px rgba(217,178,95,.75)}}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header id="ust">
+<main>
 <svg class="sprig" viewBox="0 0 320 60" aria-hidden="true" fill="none">
 <path d="M20 38 C90 20 230 20 300 38" stroke="var(--gold)" stroke-width="1.6"/>
 <g fill="var(--olive)" opacity=".85">
@@ -98,97 +47,22 @@ footer a{color:var(--gold)}
 <p class="logo2">DALLY</p>
 <p class="logo3">SOCIAL PUB</p>
 <div class="ozel" role="note"><span class="ozel-k">ÖZEL GÜNLERİNİZ İÇİN</span><strong>Özel günlerinizde en az 25 kişi olmak kaydıyla salonumuz tamamen size ayrılır.</strong></div>
-<div class="info info-top">
-<span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Folkart Time Bornova</span>
-<span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Servis 13:00'te başlar</span>
-<a href="tel:+905323236794"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Rez: 0 (532) 323 67 94</a>
-</div>
-<p class="tag">Güzel sohbetler, güzel insanlarla…</p>
-
-</header>
-</div>
-
-<nav aria-label="Menü kategorileri"><div class="scroll" id="tabs"></div></nav>
-
-<div class="wrap">
-<div class="search"><label for="q">Menüde ara</label><input id="q" type="search" placeholder="Menüde ara… (ör. köfte, Tuborg, patates)" autocomplete="off"></div>
-
-<section id="kampanyalar" data-cat>
-<h2>Kampanyalar</h2>
-<p class="sub">Arpa Suyu Gold 50 cl + yancı</p>
-<div class="camps" id="camps"></div>
-<p class="note"><strong>Yancı tabağı:</strong> 2 nugget · 2 sosis · 4 soğan halkası · 1 porsiyon patates</p>
-<div class="duo">
-<div class="tek"><div class="k">TEKTEKÇİ MENÜ · HAFTA İÇİ</div><div class="p">1000₺ <small style="font-size:15px">kişi başı</small></div><p>4 çeşit meze + 2 kişiye 35 cl Beylerbeyi</p></div>
-<div class="tek"><div class="k">TEKTEKÇİ MENÜ · HAFTA SONU</div><div class="p">1250₺ <small style="font-size:15px">kişi başı</small></div><p>6 çeşit meze + 2 kişiye 35 cl Beylerbeyi</p></div>
-</div>
-</section>
-
-<div id="menu"></div>
-<p class="empty" id="empty">Aradığınız ürün bulunamadı.</p>
-<footer>
-<div class="logo">Sembol</div>
 <div class="info">
 <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Folkart Time Bornova</span>
 <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Servis 13:00'te başlar</span>
 <a href="tel:+905323236794"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Rez: 0 (532) 323 67 94</a>
 </div>
-<p style="margin-top:18px">Yemek görselleri temsilidir. Alkollü içecekler 18 yaş altına satılmaz.</p>
-<a class="top" href="#ust">↑ Yukarı dön</a>
-</footer>
+<p class="tag">Güzel sohbetler, güzel insanlarla…</p>
+<a class="go" href="menu/">MENÜYÜ AÇ <span aria-hidden="true">→</span></a>
+<p class="go-s">Yemekler, içecekler ve kampanyalar</p>
+</main>
+<footer>
+<div class="info">
+<span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Folkart Time Bornova</span>
+<span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Servis 13:00'te başlar</span>
+<a href="tel:+905323236794"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Rez: 0 (532) 323 67 94</a>
 </div>
-
-<script>
-{
-const camps=[[1,'Çerez',320],[2,'Patates',500],[4,'Yancı Tabağı',950],[6,'Duble Yancı Tabağı',1600],[8,"3'lü Yancı Tabağı",2050]];
-const food=[
-['ana','Ana Yemekler',[['Soslu köfte',450,'kofte'],['Tavuk sote',400,'tavuksote'],['Tavuk kavurma',400,'tavukkavurma'],['Et sote',600,'etsote'],['Et kavurma',600,'etkavurma']]],
-['balik','Balıklar',[['Çipura',500,'cipura'],['Levrek',500,'levrek'],['Palamut',400,'palamut']]],
-['meze','Mezeler',[['Mezeler',200,'meze']]],
-['atistirmalik','Atıştırmalıklar',[['Çerez',200,'cerez'],['Patates',200,'patates'],['Patates / soğan halkası / sosis',230,'karisik'],['Nugget',220,'nugget'],['Bira tabağı',250,'biratabagi'],['Şinitzel / patates',300,'sinitzel']]],
-['kahvalti','Kahvaltı',[['Sahanda yumurta',200,'sahanda'],['Kahvaltı tabağı',400,'kahvalti','Yumurta, peynir, tereyağı, reçel, zeytin, domates, salatalık, salam']]]];
-const drinks=[
-['raki','Rakı',[['Beylerbeyi tek',200],['Beylerbeyi şişe 35 cl',1500],['Beylerbeyi şişe 50 cl',2100],['Beylerbeyi şişe 70 cl',2500],['Beylerbeyi şişe 100 cl',3400]]],
-['biralar','Biralar',[['Tuborg',200],['Tuborg Ice',200],['Tuborg Smooth',200],['Tuborg Filtresiz',210],['Carlsberg',210],['Carlsberg Luna',210],['Blanc',210],['Sol',250],['Weihenstephaner',250]]],
-['saraplar','Şaraplar',[['Kav Boğazkere Beyaz',320,'','10 cl'],['Kav Boğazkere Kırmızı',320,'','10 cl'],['Doluca Kırmızı',320,'','10 cl'],['Hayal Blush',320,'','10 cl']],'Kadeh · 10 cl'],
-['viskiler','Viskiler',[['Jameson',400],["Ballantine's",400],['Chivas 12',430],['Chivas Extra',450],['Aberlour 12',500],['Glenlivet 12',500],['Chivas 18',500],['Black Barrel',600]],'Tek'],
-['vodkalar','Vodkalar',[['Absolut Blue',350],['Absolut Citron',350],['Absolut Pears',350],['Koskenkorva',400],['Belvedere',575],['Beluga',575]],'Tek'],
-['cinler','Cinler',[['Beefeater',350],['Beefeater Pink',350],['Malfy Dry',400],['The Illusionist',500]],'Tek'],
-['shot','Shot',[['Olmeca',380],['Jägermeister',380]]],
-['sicak','Sıcak İçecekler',[['Çay',40],['Türk kahvesi',100],['Nescafe',100],['Filtre kahve',120],['Cappuccino',120]]],
-['soft','Soft İçecekler',[['Su 330 ml',55],['Soda',80],['Schweppes',100],['Fuse Tea',120],['Coca-Cola',120],['Fanta',120],['Sprite',120],['Churchill',130],['Burn',180]]]];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const low=s=>s.toLocaleLowerCase('tr');
-document.getElementById('camps').innerHTML=camps.map(([n,d,p],i)=>`<div class="camp${i===camps.length-1?' hi':''}" data-s="${esc(low('kampanya gold '+d))}"><b>${n}<small>×</small></b><div><div class="t">${n} × 50 cl Gold</div><div class="d">+ ${esc(d)}</div></div><div class="p">${p}₺</div></div>`).join('');
-const tabs=document.getElementById('tabs');
-const tab=c=>`<a href="#${c[0]}">${esc(c[1])}</a>`;
-tabs.innerHTML=`<a href="#kampanyalar">Kampanyalar</a>`+food.map(tab).join('')+`<span class="sep"></span>`+drinks.map(tab).join('');
-const menu=document.getElementById('menu');
-menu.innerHTML=`<div class="group">YİYECEKLER</div>`+food.map(([id,t,items])=>`<section id="${id}" data-cat><h2>${esc(t)}</h2><ul class="food">${items.map(([n,p,img,x])=>`<li data-s="${esc(low(n+' '+(x||'')+' '+t))}"><img src="img/${img}.jpg" alt="${esc(n)} (temsili)" loading="lazy" width="88" height="88"><span class="n">${esc(n)}${x?`<span class="x">${esc(x)}</span>`:''}</span><span class="pr">${p}₺</span></li>`).join('')}</ul></section>`).join('')
-+`<p class="rep">Görseller temsilidir.</p><div class="group">İÇECEKLER</div>`
-+drinks.map(([id,t,items,sub])=>`<section id="${id}" data-cat><h2>${esc(t)}</h2>${sub?`<p class="sub">${esc(sub)}</p>`:''}<ul class="items">${items.map(([n,p,x,u])=>`<li data-s="${esc(low(n+' '+(x||'')+' '+t))}"><span class="n">${esc(n)}${x?`<span class="x">${esc(x)}</span>`:''}</span><span class="dots"></span><span class="pr">${u?`<small>${u}</small>`:''}${p}₺</span></li>`).join('')}</ul></section>`).join('');
-const q=document.getElementById('q'),empty=document.getElementById('empty');
-const allSecs=[...document.querySelectorAll('[data-cat]')];
-q.addEventListener('input',()=>{const v=low(q.value.trim());let any=false;
-for(const s of allSecs){let c=0;for(const li of s.querySelectorAll('li,.camp')){const ok=!v||li.dataset.s.includes(v);li.style.display=ok?'':'none';if(ok)c++}
-const extra=s.querySelectorAll('.note,.duo');for(const e of extra)e.style.display=v?'none':'';s.style.display=c?'':'none';if(c)any=true}
-for(const g of menu.querySelectorAll('.group,.rep'))g.style.display=v?'none':'';
-empty.style.display=any?'none':'block'});
-const links=[...tabs.querySelectorAll('a')];
-const nav=document.querySelector('nav');const secs=[...document.querySelectorAll('section[id]')];
-let cur='',lock=false,lockT;
-function setActive(id){if(id===cur)return;cur=id;for(const a of links){const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on){const l=a.offsetLeft-(tabs.clientWidth-a.offsetWidth)/2;tabs.scrollTo({left:Math.max(0,l)})}}}
-function pick(){if(lock)return;const line=nav.getBoundingClientRect().bottom+30;let id=secs[0].id;
-for(const s of secs){if(s.offsetParent===null)continue;if(s.getBoundingClientRect().top<=line)id=s.id}
-if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4){const v=secs.filter(s=>s.offsetParent!==null);if(v.length)id=v[v.length-1].id}
-setActive(id)}
-let raf=0;window.addEventListener('scroll',()=>{if(lock){clearTimeout(lockT);lockT=setTimeout(()=>{lock=false},150)}if(!raf)raf=requestAnimationFrame(()=>{raf=0;pick()})},{passive:true});
-for(const a of links)a.addEventListener('click',ev=>{const id=a.getAttribute('href').slice(1);const t=document.getElementById(id);if(!t)return;ev.preventDefault();
-setActive(id);lock=true;clearTimeout(lockT);lockT=setTimeout(()=>{lock=false},1200);
-window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-nav.offsetHeight-8,behavior:'smooth'})});
-document.querySelector('.top').addEventListener('click',ev=>{ev.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
-pick();
-}
-</script>
+<p>Alkollü içecekler 18 yaş altına satılmaz.</p>
+</footer>
 </body>
 </html>
